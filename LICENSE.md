@@ -21,8 +21,14 @@ Texto legal: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
 
 Los modelos económicos subyacentes (IS-LM, OA-DA, Mundell-Fleming) y los datos de fuentes públicas (BCCh, INE, Cochilco, FRED) son de dominio público y no se ven afectados por esta licencia.
 
+## Marca registrada
+
+«MacroLab Shock Simulator» es marca denominativa registrada en el INAPI (Chile), registro N.º 1507884, clase 41, vigente hasta el 21 de agosto de 2036. La licencia CC BY-NC-SA 4.0 cubre el contenido y el código, no la marca: según su sección 2(b)(2), los derechos de patentes y marcas no son objeto de la licencia. Citar la herramienta por su nombre, como pide la atribución, no requiere autorización; usar la denominación para identificar otro producto o servicio requiere autorización del titular.
+
+Registro y documentos oficiales: https://pavelgomez.github.io/MacroLab-Shock-Simulator/marca/
+
 ## Sin garantías
 
 Herramienta pedagógica. No constituye asesoramiento económico ni financiero.
 
-*Archivo generado en abril de 2026.*
+*Archivo generado en abril de 2026. Sección de marca agregada en diciembre de 2026.*
