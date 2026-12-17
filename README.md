@@ -194,3 +194,24 @@ Esta obra está licenciada bajo [Creative Commons Atribución – No Comercial �
 **No puedes:** usar esta herramienta ni versiones derivadas con fines comerciales sin autorización expresa del autor.
 
 Ver [LICENSE.md](./LICENSE.md) para el texto completo.
+
+## Marca registrada
+
+**MacroLab Shock Simulator®** es una marca denominativa registrada en el
+Instituto Nacional de Propiedad Industrial (INAPI) de Chile.
+
+| | |
+|---|---|
+| Registro | N.º 1507884 (solicitud N.º 1667302) |
+| Clase | 41 · Clases personalizadas [educación y formación] |
+| Publicación | Diario Oficial, 24 de abril de 2026 · CVE 2799946 |
+| Concesión | Resolución C-2026-232830 |
+| Vigencia | Hasta el 21 de agosto de 2036 |
+
+El título, la resolución de concesión y la publicación del Diario Oficial están en
+[`marca/documentos/`](marca/documentos/), con sus huellas SHA-256, y se presentan en
+la página [Marca registrada](https://pavelgomez.github.io/MacroLab-Shock-Simulator/marca/).
+
+La licencia CC BY-NC-SA 4.0 cubre el contenido y el código, no la marca (sección 2(b)(2)
+de la licencia). Usar la denominación para identificar otro producto o servicio requiere
+autorización del titular.
